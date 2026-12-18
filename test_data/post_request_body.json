@@ -1,11 +1,21 @@
 {
-    "firstname": "Jim",
-    "lastname": "Brown",
-    "totalprice": 1000,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkIn": "2023-01-01",
-        "checkOut": "2023-01-10"
-    },
-    "additionalneeds": "super bowls"
+  "firstname": "James",
+  "lastname": "Brown",
+  "totalprice": 111,
+  "depositpaid": true,
+  "bookingdates": { "checkin": "2018-01-01", "checkout": "2019-01-01" },
+  "additionalneeds": "Breakfast"
 }
+
+
+// {
+//     "firstname": "Jim",
+//     "lastname": "Brown",
+//     "totalprice": 1000,
+//     "depositpaid": true,
+//     "bookingdates": {
+//         "checkIn": "2023-01-01",
+//         "checkOut": "2023-01-10"
+//     },
+//     "additionalneeds": "super bowls"
+// }
